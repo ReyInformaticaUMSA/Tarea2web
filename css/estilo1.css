@@ -1,0 +1,18 @@
+*{
+    margin: 5px;
+    padding: 10px;
+    border: 0px;
+}
+body{
+    background-color: aqua;
+    padding: 2px;
+}
+header{
+    background-color: blueviolet;
+    width: auto;
+    padding: 50px;
+}
+nav{background-color: gold;}
+section{background-color: aquamarine;}
+aside{background-color: cornflowerblue;}
+footer{background-color: coral;}
